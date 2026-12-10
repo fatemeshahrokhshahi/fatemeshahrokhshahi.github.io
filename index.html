@@ -227,10 +227,13 @@
     <section>
         <h2>About</h2>
         <p>
-            I am a researcher working on the reliability and trustworthiness of large language models. My work is driven by
-            a direct concern: LLMs are now accessible to everyone, yet their reasoning failures remain poorly understood and
-            difficult to anticipate. I believe technology should genuinely help people, and that is only possible when the
-            systems they rely on are transparent about what they can and cannot do.
+            I am a researcher working on the reliability and interpretability of large language models. My work is driven by a direct concern: LLMs are now used daily by millions of people who cannot tell a confident but wrong answer from a correct one, yet we still understand little about why these systems fail or what happens inside them when they do. I believe technology should genuinely help people, and that is only possible when we can check what a system is actually doing, not only what it says it is doing.
+
+So far, my work has studied LLM reasoning from the outside: why models fail on logical inference, whether those failures can be predicted before the model is queried, and how targeted prompting can make their behaviour more consistent. One of my own results showed the limit of that approach: after targeted prompting, the failures that remained became harder to predict from the input. So I have started working with model internals, using methods such as activation steering and Jacobian lens readouts. I want to know whether a model's explanations reflect what actually happened inside it, whether failures that look unpredictable from the outside leave an internal trace, and whether models' reports about themselves match their internal states. That last question matters for AI safety and for the emerging empirical study of AI welfare.
+
+Knowing when not to trust a model is, I believe, as important for AI safety as any alignment technique applied after the fact.
+
+Research Interests: Mechanistic Interpretability, Faithfulness of Model Explanations, LLM Reasoning, Failure Prediction, AI Safety, Model Self-Reports and AI Welfare, Trustworthy AI
         </p>
         <p>
             My research focuses on understanding why LLMs fail on logical inference, predicting when they will fail, and
