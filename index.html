@@ -227,22 +227,13 @@
     <section>
         <h2>About</h2>
         <p>
-            I am a researcher working on the reliability and interpretability of large language models. My work is driven by a direct concern: LLMs are now used daily by millions of people who cannot tell a confident but wrong answer from a correct one, yet we still understand little about why these systems fail or what happens inside them when they do. I believe technology should genuinely help people, and that is only possible when we can check what a system is actually doing, not only what it says it is doing.
+           I am a researcher working on the interpretability of large language models. I believe technology should genuinely help people, and for LLMs that depends on something we still cannot do well: knowing what a model is actually doing when it produces an answer. A correct-looking answer, or a convincing explanation of it, tells us little about the computation behind it. Most people who rely on these systems have no way to see that difference, and often researchers cannot either.
 
-So far, my work has studied LLM reasoning from the outside: why models fail on logical inference, whether those failures can be predicted before the model is queried, and how targeted prompting can make their behaviour more consistent. One of my own results showed the limit of that approach: after targeted prompting, the failures that remained became harder to predict from the input. So I have started working with model internals, using methods such as activation steering and Jacobian lens readouts. I want to know whether a model's explanations reflect what actually happened inside it, whether failures that look unpredictable from the outside leave an internal trace, and whether models' reports about themselves match their internal states. That last question matters for AI safety and for the emerging empirical study of AI welfare.
+I came to this question through my earlier work on logical reasoning in LLMs, where I studied models through their behaviour: what they answered, and how that changed with different prompts. That work showed me how much behaviour leaves unexplained. A model can endorse the correct principle and still reason its way to the wrong answer, and the reasoning it writes out is not necessarily what produces its output. Understanding why a model behaves as it does means looking at the computation itself.
 
-Knowing when not to trust a model is, I believe, as important for AI safety as any alignment technique applied after the fact.
+My current work asks whether what models tell us matches what happens inside them: whether the concepts a model cites in an explanation are actually used in its computation, and whether its reports about itself reflect its internal states. I see this as groundwork for AI safety, since we cannot judge when to trust a model, or correct it when it goes wrong, without knowing what it is doing. The question about self-reports also connects to the emerging empirical study of AI welfare.
 
-Research Interests: Mechanistic Interpretability, Faithfulness of Model Explanations, LLM Reasoning, Failure Prediction, AI Safety, Model Self-Reports and AI Welfare, Trustworthy AI
-        </p>
-        <p>
-            My research focuses on understanding why LLMs fail on logical inference, predicting when they will fail, and
-            designing interventions that make their behaviour more consistent and interpretable. Reliable, transparent AI
-            is not a secondary concern, it is the foundation everything else has to be built on.
-        </p>
-        <p class="research-interests">
-            <strong>Research Interests:</strong> Large Language Models, Logical Reasoning, Modal Logic, Failure Prediction,
-            Trustworthy AI, Natural Language Processing, Prompt Engineering
+Research Interests: Mechanistic Interpretability, Faithfulness of Explanations, Model Self-Reports, AI Safety, AI Welfare, Trustworthy AI
         </p>
     </section>
 
